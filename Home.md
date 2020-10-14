@@ -2,7 +2,7 @@ Welcome to the code_party_kp wiki!
 
 # HowTo Synch with homework repository
 
-1. add Repository as upstream
+1. (ONLY INITIALLY, NOT EVERY TIME) add Repository as upstream
 ```bash
 git remote add upstream https://github.com/Systems-Development-and-Frameworks/homework.git
 ```
