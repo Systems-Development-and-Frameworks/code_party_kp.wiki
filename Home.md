@@ -1,6 +1,6 @@
 Welcome to the code_party_kp wiki!
 
-# HowTo Synch with /homework repository
+# HowTo Synch with homework repository
 
 1. add Repository as upstream
 ```bash
