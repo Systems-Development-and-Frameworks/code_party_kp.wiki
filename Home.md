@@ -4,7 +4,7 @@ Welcome to the code_party_kp wiki!
 
 - One feature branch per exercise (e.g `Exercise1`).
 - Everyone creates their own branches branching from it and works in them. 
-- After those branches are merged to `Exercise1` create a PR to merge `Exercise1` to `main` and add the teachers as reviewers.
+- After those branches are merged to `Exercise1` create a PR to merge `Exercise1` into `main` and add the teachers as reviewers.
 
 
 ## HowTo Synch with homework repository
